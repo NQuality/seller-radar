@@ -2,6 +2,8 @@
 
 Amazon 北美与欧洲卖家情报内部站：采集公开来源，用中文归纳变化，保留行业热度榜，并按经营影响与紧迫度生成卖家行动排序。
 
+> **上游与来源**：本项目是基于开源项目 [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT)（MIT License）二次开发而来，站点品牌“卖家雷达”与上游项目及其 Logo 无关。完整派生关系与版权声明见 [ATTRIBUTION.md](ATTRIBUTION.md)。
+
 > 当前状态：**PROVISIONAL**。尚未完成 120 条真实样本校准与本地连续 7 天稳定运行，因此正式即时提醒和迁云均保持关闭。
 
 卖家雷达不是 Amazon 官方服务，不使用 Amazon Logo，也不登录 Seller Central、保存 Amazon Cookie 或修改任何卖家账号数据。
