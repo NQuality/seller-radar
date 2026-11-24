@@ -1,0 +1,447 @@
+{
+  "$comment": "卖家雷达候选信源。enabled=true 仅表示已通过 scripts/validate-seller-sources.ts 的公开读取校验；HOLD 只保留人工转入入口，不使用付费渲染。全文展示与全文 RSS 均默认关闭。",
+  "sources": [
+    {
+      "id": "amazon-sp-api-changelog",
+      "name": "Amazon SP-API Changelog",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://developer-docs.amazon.com/sp-api/changelog.rss",
+        "itemUrlPrefixRewrite": { "from": "https://developer-docs.amazon/", "to": "https://developer-docs.amazon.com/" },
+        "_aihot": { "initialBackfillLimit": 12 }
+      },
+      "tier": "T1", "owner_entity_id": "amazon-sp-api", "participation_mode": "editorial", "interval_minutes": 120,
+      "tags": ["市场:GLOBAL", "全球", "市场与工具", "SP-API", "官方证据"], "enabled": true
+    },
+    {
+      "id": "amazon-about-news",
+      "name": "About Amazon News",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.aboutamazon.com/rss/feed.rss", "_aihot": { "initialBackfillLimit": 12 } },
+      "tier": "T1", "owner_entity_id": "amazon", "participation_mode": "editorial", "interval_minutes": 120,
+      "tags": ["市场:GLOBAL", "全球", "平台政策与账号", "市场与工具", "官方证据"], "enabled": true
+    },
+    {
+      "id": "amazon-sp-api-model-releases",
+      "name": "Amazon SP-API Models Releases",
+      "kind": "rss",
+      "config": { "feedUrl": "https://github.com/amzn/selling-partner-api-models/releases.atom", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T1", "owner_entity_id": "amazon-sp-api", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:GLOBAL", "全球", "市场与工具", "SP-API", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://github.com/amzn/selling-partner-api-models/releases",
+      "hold_reason": "官方 Atom 当前只有版本标题和日期，没有可供摘要或判断影响的正文；由 SP-API Changelog 覆盖正式更新。"
+    },
+    {
+      "id": "us-ftc-press",
+      "name": "U.S. FTC Press Releases",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.ftc.gov/feeds/press-release.xml", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": "ftc", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:US", "美国站", "合规与税务", "FTC", "官方证据"], "enabled": true
+    },
+    {
+      "id": "us-ftc-consumer-protection",
+      "name": "U.S. FTC Consumer Protection",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": "ftc", "participation_mode": "editorial", "interval_minutes": 240,
+      "tags": ["市场:US", "美国站", "合规与税务", "FTC", "官方证据"], "enabled": true
+    },
+    {
+      "id": "us-ftc-business-blog",
+      "name": "U.S. FTC Business Blog",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.ftc.gov/feeds/business-blog-gd.xml", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": "ftc", "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:US", "美国站", "合规与税务", "FTC", "官方证据"], "enabled": true
+    },
+    {
+      "id": "us-cpsc-recalls",
+      "name": "U.S. CPSC Recalls",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS", "_aihot": { "initialBackfillLimit": 15 } },
+      "tier": "T1", "owner_entity_id": "cpsc", "participation_mode": "editorial", "interval_minutes": 120,
+      "tags": ["市场:US", "美国站", "合规与税务", "产品安全", "CPSC", "官方证据"], "enabled": true
+    },
+    {
+      "id": "us-cpsc-news",
+      "name": "U.S. CPSC News",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/News-RSS", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": "cpsc", "participation_mode": "editorial", "interval_minutes": 240,
+      "tags": ["市场:US", "美国站", "合规与税务", "产品安全", "CPSC", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://www.cpsc.gov/Newsroom/News-Releases",
+      "hold_reason": "官方 RSS 的 pubDate 使用非标准日期格式，现有解析器无法可靠确定时区；CPSC Recalls 源继续启用。"
+    },
+    {
+      "id": "uk-cma",
+      "name": "UK Competition and Markets Authority",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": "cma", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:UK", "英国站", "平台政策与账号", "合规与税务", "CMA", "官方证据"], "enabled": true
+    },
+    {
+      "id": "uk-opss",
+      "name": "UK Office for Product Safety and Standards",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.gov.uk/government/organisations/office-for-product-safety-and-standards.atom", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": null, "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:UK", "英国站", "合规与税务", "产品安全", "官方证据"], "enabled": true
+    },
+    {
+      "id": "uk-hmrc",
+      "name": "UK HM Revenue & Customs",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": null, "participation_mode": "editorial", "interval_minutes": 240,
+      "tags": ["市场:UK", "英国站", "合规与税务", "VAT", "官方证据"], "enabled": true
+    },
+    {
+      "id": "uk-product-safety-alerts",
+      "name": "UK Product Safety Alerts, Reports and Recalls",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.gov.uk/product-safety-alerts-reports-recalls.atom", "_aihot": { "initialBackfillLimit": 15 } },
+      "tier": "T1", "owner_entity_id": null, "participation_mode": "editorial", "interval_minutes": 120,
+      "tags": ["市场:UK", "英国站", "合规与税务", "产品安全", "官方证据"], "enabled": true
+    },
+    {
+      "id": "eu-commission-presscorner",
+      "name": "European Commission Press Corner",
+      "kind": "rss",
+      "config": { "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en", "_aihot": { "initialBackfillLimit": 12 } },
+      "tier": "T1", "owner_entity_id": "eu-commission", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:EU", "欧洲", "合规与税务", "European Commission", "官方证据"], "enabled": true
+    },
+    {
+      "id": "de-bundeskartellamt",
+      "name": "Bundeskartellamt News",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.bundeskartellamt.de/DE/Service/RSS/_documents/rssnewsfeed.xml", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": "bundeskartellamt", "participation_mode": "editorial", "interval_minutes": 240,
+      "tags": ["市场:DE", "德国站", "合规与税务", "Bundeskartellamt", "官方证据"], "enabled": true
+    },
+    {
+      "id": "es-cnmc",
+      "name": "CNMC News",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.cnmc.es/feed/all", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": "cnmc", "participation_mode": "editorial", "interval_minutes": 240,
+      "tags": ["市场:ES", "西班牙站", "合规与税务", "CNMC", "官方证据"], "enabled": true
+    },
+    {
+      "id": "ca-gazette-part-1",
+      "name": "Canada Gazette Part I",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.gazette.gc.ca/rss/p1-eng.xml", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": null, "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:CA", "加拿大站", "合规与税务", "官方证据"], "enabled": true
+    },
+    {
+      "id": "ca-gazette-part-2",
+      "name": "Canada Gazette Part II",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.gazette.gc.ca/rss/p2-eng.xml", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": null, "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:CA", "加拿大站", "合规与税务", "官方证据"], "enabled": true
+    },
+    {
+      "id": "ca-gazette-extra",
+      "name": "Canada Gazette Extra Editions",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.gazette.gc.ca/rss/en-ls-eng.xml", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": null, "participation_mode": "editorial", "interval_minutes": 720,
+      "tags": ["市场:CA", "加拿大站", "合规与税务", "官方证据"], "enabled": true
+    },
+    {
+      "id": "it-gazzetta-generale",
+      "name": "Gazzetta Ufficiale Serie Generale",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.gazzettaufficiale.it/rss/SG", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": null, "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:IT", "意大利站", "合规与税务", "官方证据"], "enabled": true
+    },
+    {
+      "id": "it-gazzetta-speciale",
+      "name": "Gazzetta Ufficiale Serie Speciale UE",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.gazzettaufficiale.it/rss/S2", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1", "owner_entity_id": null, "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:IT", "意大利站", "合规与税务", "官方证据"], "enabled": true
+    },
+    {
+      "id": "mx-amvo-blog",
+      "name": "AMVO México Blog",
+      "kind": "rss",
+      "config": { "feedUrl": "https://blog.amvo.org.mx/blog/rss.xml", "_aihot": { "initialBackfillLimit": 10 } },
+      "tier": "T1_5", "owner_entity_id": null, "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:MX", "墨西哥站", "市场与工具", "行业协会"], "enabled": true
+    },
+    {
+      "id": "media-retail-dive",
+      "name": "Retail Dive",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.retaildive.com/feeds/news/", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T2", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:GLOBAL", "全球", "市场与工具", "行业媒体"], "enabled": true
+    },
+    {
+      "id": "media-jungle-scout",
+      "name": "Jungle Scout Blog",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.junglescout.com/blog/feed/", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T2", "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:GLOBAL", "全球", "市场与工具", "卖家工具", "行业媒体"], "enabled": true
+    },
+    {
+      "id": "media-channelx",
+      "name": "ChannelX",
+      "kind": "rss",
+      "config": { "feedUrl": "https://channelx.world/feed/", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T2", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:EU", "欧洲", "市场与工具", "行业媒体"], "enabled": true
+    },
+    {
+      "id": "media-eseller365",
+      "name": "eSeller365",
+      "kind": "rss",
+      "config": { "feedUrl": "https://eseller365.com/feed/", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T2", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:GLOBAL", "全球", "平台政策与账号", "市场与工具", "行业媒体"], "enabled": true
+    },
+    {
+      "id": "media-modern-retail",
+      "name": "Modern Retail",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.modernretail.co/feed/", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T2", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:GLOBAL", "全球", "市场与工具", "行业媒体"], "enabled": true
+    },
+    {
+      "id": "media-ecommerce-news-eu",
+      "name": "Ecommerce News Europe",
+      "kind": "rss",
+      "config": { "feedUrl": "https://ecommercenews.eu/feed/", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T2", "participation_mode": "editorial", "interval_minutes": 240,
+      "tags": ["市场:EU", "欧洲", "市场与工具", "行业媒体"], "enabled": true
+    },
+    {
+      "id": "media-ecommerce-nation",
+      "name": "Ecommerce Nation",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.ecommerce-nation.com/feed/", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T2", "participation_mode": "editorial", "interval_minutes": 240,
+      "tags": ["市场:EU", "欧洲", "市场与工具", "行业媒体"], "enabled": true
+    },
+    {
+      "id": "media-digital-commerce-360",
+      "name": "Digital Commerce 360",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.digitalcommerce360.com/feed/", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T2", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:US", "美国站", "市场与工具", "行业媒体"], "enabled": true
+    },
+    {
+      "id": "media-supply-chain-dive",
+      "name": "Supply Chain Dive",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.supplychaindive.com/feeds/news/", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T2", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:GLOBAL", "全球", "费用与物流", "行业媒体"], "enabled": true
+    },
+    {
+      "id": "media-freightwaves",
+      "name": "FreightWaves",
+      "kind": "rss",
+      "config": { "feedUrl": "https://www.freightwaves.com/feed", "_aihot": { "initialBackfillLimit": 8 } },
+      "tier": "T2", "participation_mode": "editorial", "interval_minutes": 180,
+      "tags": ["市场:GLOBAL", "全球", "费用与物流", "行业媒体"], "enabled": true
+    },
+    {
+      "id": "ca-competition-bureau-news",
+      "name": "Competition Bureau Canada News",
+      "kind": "web_list",
+      "config": {
+        "url": "https://competition-bureau.canada.ca/en/how-we-foster-competition/education-and-outreach/news-releases",
+        "parseMode": "html", "itemSelector": "tbody tr", "linkSelector": "a[href*='/competition-bureau/news/']",
+        "titleSelector": "a[href*='/competition-bureau/news/']", "publishedAtSelector": "td:first-child .hidden",
+        "publishedAtUtcOffset": "-05:00", "allowUrlPrefixes": ["https://www.canada.ca/en/competition-bureau/news/"],
+        "detail": { "maxFetches": 8 }
+      },
+      "tier": "T1", "owner_entity_id": "competition-bureau-ca", "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:CA", "加拿大站", "合规与税务", "Competition Bureau Canada", "官方证据", "HOLD"], "enabled": false,
+      "hold_reason": "2026-10-22 两轮完整复验均返回 HTTP 503，校验器重试后仍失败；暂停自动采集，保留官方入口供人工转入，恢复稳定抓取后再启用。"
+    },
+    {
+      "id": "nl-acm-publications",
+      "name": "Netherlands ACM Publications",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.acm.nl/en/publications", "parseMode": "html", "itemSelector": ".m-card",
+        "linkSelector": ".m-card__title a", "titleSelector": ".m-card__title",
+        "publishedAtSelector": ".m-card__meta span:last-child", "publishedAtUtcOffset": "+01:00",
+        "allowUrlPrefixes": ["https://www.acm.nl/en/publications/"], "detail": { "maxFetches": 8 }
+      },
+      "tier": "T1", "owner_entity_id": "acm", "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:NL", "荷兰站", "合规与税务", "ACM", "官方证据"], "enabled": true
+    },
+    {
+      "id": "be-fps-economy-news",
+      "name": "Belgium FPS Economy News",
+      "kind": "web_list",
+      "config": {
+        "url": "https://economie.fgov.be/en/news", "parseMode": "html", "itemSelector": "li.media",
+        "linkSelector": ".field--name-node-title a", "titleSelector": ".field--name-node-title",
+        "publishedAtSelector": "time", "publishedAtUtcOffset": "+01:00",
+        "allowUrlPrefixes": ["https://economie.fgov.be/en/"], "detail": { "maxFetches": 8 }
+      },
+      "tier": "T1", "owner_entity_id": "fps-economy-be", "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:BE", "比利时站", "合规与税务", "FPS Economy Belgium", "官方证据"], "enabled": true
+    },
+    {
+      "id": "fr-service-public-business",
+      "name": "France Service Public Entreprendre",
+      "kind": "web_list",
+      "config": {
+        "url": "https://entreprendre.service-public.gouv.fr/actualites", "parseMode": "html",
+        "itemSelector": "[data-test='carte']", "linkSelector": "[data-test='carte-titre'] a",
+        "titleSelector": "[data-test='carte-titre']", "publishedAtUtcOffset": "+01:00",
+        "allowUrlPrefixes": ["https://entreprendre.service-public.gouv.fr/actualites/"], "detail": { "maxFetches": 8 }
+      },
+      "tier": "T1", "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:FR", "法国站", "合规与税务", "官方证据"], "enabled": true
+    },
+    {
+      "id": "se-consumer-agency-news",
+      "name": "Swedish Consumer Agency News",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.konsumentverket.se/artikellista/nyheter-och-pressmeddelanden/", "parseMode": "html",
+        "itemSelector": "a[data-comp='listitem']", "linkSelector": "a[data-comp='listitem']",
+        "titleSelector": "[class*='listItemHeadline']", "publishedAtUtcOffset": "+01:00",
+        "allowUrlPrefixes": ["https://www.konsumentverket.se/"],
+        "detail": { "maxFetches": 8, "publishedAtRegex": "\"publishedAt\":\"([^\"]+)\"" }
+      },
+      "tier": "T1", "participation_mode": "editorial", "interval_minutes": 360,
+      "tags": ["市场:SE", "瑞典站", "合规与税务", "官方证据"], "enabled": true
+    },
+    {
+      "id": "se-consumer-agency-recalls",
+      "name": "Swedish Consumer Agency Recalls and Safety Warnings",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.konsumentverket.se/artikellista/aterkallelser-och-varningar-for-sakerhetsbrister/", "parseMode": "html",
+        "itemSelector": "a[data-comp='listitem']", "linkSelector": "a[data-comp='listitem']",
+        "titleSelector": "[class*='listItemHeadline']", "publishedAtUtcOffset": "+01:00",
+        "allowUrlPrefixes": ["https://www.konsumentverket.se/"],
+        "detail": { "maxFetches": 8, "publishedAtRegex": "\"publishedAt\":\"([^\"]+)\"" }
+      },
+      "tier": "T1", "participation_mode": "editorial", "interval_minutes": 240,
+      "tags": ["市场:SE", "瑞典站", "合规与税务", "产品安全", "官方证据"], "enabled": true
+    },
+    {
+      "id": "hold-amazon-seller-news-na", "name": "Amazon Seller News North America", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://sellercentral.amazon.com/"] },
+      "tier": "T1", "owner_entity_id": "amazon", "participation_mode": "isolated", "interval_minutes": 1440,
+      "tags": ["市场:NA", "北美", "平台政策与账号", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://sellercentral.amazon.com/news",
+      "hold_reason": "需要 Seller Central 登录；V1 禁止自动登录、Cookie 和私有页面抓取，仅允许人工脱敏转入。"
+    },
+    {
+      "id": "hold-amazon-seller-news-eu", "name": "Amazon Seller News Europe", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://sellercentral.amazon.co.uk/", "https://sellercentral.amazon.de/"] },
+      "tier": "T1", "owner_entity_id": "amazon", "participation_mode": "isolated", "interval_minutes": 1440,
+      "tags": ["市场:EU", "欧洲", "平台政策与账号", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://sellercentral.amazon.co.uk/news",
+      "hold_reason": "需要 Seller Central 登录；V1 只接受浏览器本地脱敏后由管理员提交的文本。"
+    },
+    {
+      "id": "hold-amazon-ads-updates", "name": "Amazon Ads Updates", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://advertising.amazon.com/", "https://advertising.amazon.co.uk/"] },
+      "tier": "T1", "owner_entity_id": "amazon-ads", "participation_mode": "isolated", "interval_minutes": 720,
+      "tags": ["市场:GLOBAL", "全球", "广告与流量", "Amazon Ads", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://advertising.amazon.com/library/news",
+      "hold_reason": "列表依赖动态渲染且未确认稳定 RSS/JSON；V1 不启用付费渲染。"
+    },
+    {
+      "id": "hold-amazon-seller-forums-us", "name": "Amazon Seller Forums US", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://sellercentral.amazon.com/seller-forums/"] },
+      "tier": "T2", "owner_entity_id": "amazon", "participation_mode": "hot_signal", "interval_minutes": 360,
+      "tags": ["市场:US", "美国站", "社区信号", "HOLD"], "enabled": false,
+      "homepage": "https://sellercentral.amazon.com/seller-forums/",
+      "hold_reason": "未确认无需登录且可稳定获取的公开 RSS/JSON；只可作为社区线索。"
+    },
+    {
+      "id": "hold-amazon-seller-forums-eu", "name": "Amazon Seller Forums Europe", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://sellercentral.amazon.co.uk/seller-forums/", "https://sellercentral.amazon.de/seller-forums/"] },
+      "tier": "T2", "owner_entity_id": "amazon", "participation_mode": "hot_signal", "interval_minutes": 360,
+      "tags": ["市场:EU", "欧洲", "社区信号", "HOLD"], "enabled": false,
+      "homepage": "https://sellercentral.amazon.co.uk/seller-forums/",
+      "hold_reason": "未确认稳定公开接口；社区内容不能独立支持影响结论或即时提醒。"
+    },
+    {
+      "id": "hold-ca-product-recalls", "name": "Health Canada Recalls and Safety Alerts", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://recalls-rappels.canada.ca/"] },
+      "tier": "T1", "participation_mode": "isolated", "interval_minutes": 360,
+      "tags": ["市场:CA", "加拿大站", "合规与税务", "产品安全", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://recalls-rappels.canada.ca/en",
+      "hold_reason": "公开 RSS 在本机校验返回 403；连续失败不得静默启用。"
+    },
+    {
+      "id": "hold-mx-profeco", "name": "PROFECO México", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://www.gob.mx/profeco/"] },
+      "tier": "T1", "participation_mode": "isolated", "interval_minutes": 720,
+      "tags": ["市场:MX", "墨西哥站", "合规与税务", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://www.gob.mx/profeco",
+      "hold_reason": "gob.mx 在本机公开抓取返回 403；等待可审计的 RSS/JSON 或人工转入。"
+    },
+    {
+      "id": "hold-fr-dgccrf", "name": "DGCCRF France", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://www.economie.gouv.fr/dgccrf/"] },
+      "tier": "T1", "owner_entity_id": "dgccrf", "participation_mode": "isolated", "interval_minutes": 720,
+      "tags": ["市场:FR", "法国站", "合规与税务", "DGCCRF", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://www.economie.gouv.fr/dgccrf/actualites",
+      "hold_reason": "公开列表受 Cloudflare 拦截；不使用付费渲染绕过。"
+    },
+    {
+      "id": "hold-it-agcm", "name": "AGCM Italy", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://www.agcm.it/"] },
+      "tier": "T1", "owner_entity_id": "agcm", "participation_mode": "isolated", "interval_minutes": 720,
+      "tags": ["市场:IT", "意大利站", "合规与税务", "AGCM", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://www.agcm.it/media/comunicati-stampa",
+      "hold_reason": "公开列表在本机返回 403；保留为人工核查来源。"
+    },
+    {
+      "id": "hold-eu-echa", "name": "European Chemicals Agency", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://echa.europa.eu/"] },
+      "tier": "T1", "owner_entity_id": "echa", "participation_mode": "isolated", "interval_minutes": 720,
+      "tags": ["市场:EU", "欧洲", "合规与税务", "ECHA", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://echa.europa.eu/news-and-events/news-alerts",
+      "hold_reason": "候选 feed 在本机返回 403，尚无稳定公开替代接口。"
+    },
+    {
+      "id": "hold-pl-uokik", "name": "UOKiK Poland", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://uokik.gov.pl/"] },
+      "tier": "T1", "owner_entity_id": "uokik", "participation_mode": "isolated", "interval_minutes": 720,
+      "tags": ["市场:PL", "波兰站", "合规与税务", "UOKiK", "官方证据", "HOLD"], "enabled": false,
+      "homepage": "https://uokik.gov.pl/en/feed",
+      "hold_reason": "已发现官方 feed，但本机连续连接超时；待云端网络复验后再启用。"
+    },
+    {
+      "id": "hold-reddit-fba", "name": "Reddit r/FulfillmentByAmazon", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://www.reddit.com/r/FulfillmentByAmazon/"] },
+      "tier": "T2", "participation_mode": "hot_signal", "interval_minutes": 360,
+      "tags": ["市场:GLOBAL", "全球", "社区信号", "HOLD"], "enabled": false,
+      "homepage": "https://www.reddit.com/r/FulfillmentByAmazon/",
+      "hold_reason": "公开 RSS 在本机未稳定通过；即使启用也只作为 hot_signal，不支持正式提醒。"
+    },
+    {
+      "id": "hold-reddit-amazonseller", "name": "Reddit r/AmazonSeller", "kind": "external",
+      "config": { "publisherRole": "organization", "publisherUrlPrefixes": ["https://www.reddit.com/r/AmazonSeller/"] },
+      "tier": "T2", "participation_mode": "hot_signal", "interval_minutes": 360,
+      "tags": ["市场:GLOBAL", "全球", "社区信号", "HOLD"], "enabled": false,
+      "homepage": "https://www.reddit.com/r/AmazonSeller/",
+      "hold_reason": "公开 RSS 在本机未稳定通过；社区说法不得被模型当作官方变化。"
+    }
+  ]
+}

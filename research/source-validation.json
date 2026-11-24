@@ -1,0 +1,978 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-24T08:11:58.288Z",
+  "status": "PASS",
+  "policy": {
+    "candidateRange": [
+      35,
+      50
+    ],
+    "minimumEnabledPassing": 30,
+    "paidRenderingAllowed": false,
+    "fullTextPublishingAllowed": false
+  },
+  "counts": {
+    "candidates": 50,
+    "configuredEnabled": 34,
+    "passingEnabled": 34,
+    "failingEnabled": 0,
+    "hold": 16
+  },
+  "catalogErrors": [],
+  "results": [
+    {
+      "id": "amazon-sp-api-changelog",
+      "name": "Amazon SP-API Changelog",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://developer-docs.amazon.com/sp-api/changelog.rss",
+      "itemCount": 10,
+      "elapsedMs": 1944,
+      "sample": {
+        "title": "November 18, 2026 SP-API Release",
+        "url": "https://developer-docs.amazon.com/sp-api/changelog/november-2026-sp-api-release",
+        "publishedAt": "2026-11-18T19:49:58.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 184
+      },
+      "detail": null
+    },
+    {
+      "id": "amazon-about-news",
+      "name": "About Amazon News",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://www.aboutamazon.com/rss/feed.rss",
+      "itemCount": 10,
+      "elapsedMs": 1423,
+      "sample": {
+        "title": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
+        "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss",
+        "publishedAt": "2026-11-23T21:57:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 170
+      },
+      "detail": null
+    },
+    {
+      "id": "us-ftc-press",
+      "name": "U.S. FTC Press Releases",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "US"
+      ],
+      "endpoint": "https://www.ftc.gov/feeds/press-release.xml",
+      "itemCount": 10,
+      "elapsedMs": 2155,
+      "sample": {
+        "title": "Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ten-additional-states-join-ftc-lawsuit-alleging-dollar-general-charged-consumers-more-advertised",
+        "publishedAt": "2026-11-20T12:00:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 376
+      },
+      "detail": null
+    },
+    {
+      "id": "us-ftc-consumer-protection",
+      "name": "U.S. FTC Consumer Protection",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "US"
+      ],
+      "endpoint": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+      "itemCount": 30,
+      "elapsedMs": 2925,
+      "sample": {
+        "title": "Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ten-additional-states-join-ftc-lawsuit-alleging-dollar-general-charged-consumers-more-advertised",
+        "publishedAt": "2026-11-20T12:00:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 1752
+      },
+      "detail": null
+    },
+    {
+      "id": "us-ftc-business-blog",
+      "name": "U.S. FTC Business Blog",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "US"
+      ],
+      "endpoint": "https://www.ftc.gov/feeds/business-blog-gd.xml",
+      "itemCount": 10,
+      "elapsedMs": 811,
+      "sample": {
+        "title": "Auto industry: have questions about how to comply with the FTC Act? These new FAQs can help",
+        "url": "https://www.ftc.gov/business-guidance/blog/2026/11/auto-industry-have-questions-about-how-comply-ftc-act-these-new-faqs-can-help",
+        "publishedAt": "2026-11-23T14:01:05.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 414
+      },
+      "detail": null
+    },
+    {
+      "id": "us-cpsc-recalls",
+      "name": "U.S. CPSC Recalls",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "US"
+      ],
+      "endpoint": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS",
+      "itemCount": 40,
+      "elapsedMs": 1333,
+      "sample": {
+        "title": "Hultafors Group North America Recalls Lighted Portfolios, Angle Locators, Calipers and Calculators Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+        "url": "https://www.cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+        "publishedAt": "2026-11-18T16:00:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 442
+      },
+      "detail": null
+    },
+    {
+      "id": "uk-cma",
+      "name": "UK Competition and Markets Authority",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "UK"
+      ],
+      "endpoint": "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom",
+      "itemCount": 20,
+      "elapsedMs": 939,
+      "sample": {
+        "title": "Tell us your views on personal AI agents",
+        "url": "https://www.gov.uk/guidance/tell-us-your-views-on-personal-ai-agents",
+        "publishedAt": "2026-11-24T07:03:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 106
+      },
+      "detail": null
+    },
+    {
+      "id": "uk-opss",
+      "name": "UK Office for Product Safety and Standards",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "UK"
+      ],
+      "endpoint": "https://www.gov.uk/government/organisations/office-for-product-safety-and-standards.atom",
+      "itemCount": 20,
+      "elapsedMs": 518,
+      "sample": {
+        "title": "National regulation: construction products",
+        "url": "https://www.gov.uk/guidance/national-regulation-construction-products",
+        "publishedAt": "2026-11-23T11:49:08.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 70
+      },
+      "detail": null
+    },
+    {
+      "id": "uk-hmrc",
+      "name": "UK HM Revenue & Customs",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "UK"
+      ],
+      "endpoint": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom",
+      "itemCount": 20,
+      "elapsedMs": 352,
+      "sample": {
+        "title": "Guidance: Self Assessment payment plan: service availability and issues",
+        "url": "https://www.gov.uk/government/publications/self-assessment-payment-plan-service-availability-and-issues",
+        "publishedAt": "2026-11-23T17:08:56.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 89
+      },
+      "detail": null
+    },
+    {
+      "id": "uk-product-safety-alerts",
+      "name": "UK Product Safety Alerts, Reports and Recalls",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "UK"
+      ],
+      "endpoint": "https://www.gov.uk/product-safety-alerts-reports-recalls.atom",
+      "itemCount": 50,
+      "elapsedMs": 863,
+      "sample": {
+        "title": "Product Safety Report: Girls Makeup Toy Kit (2601-0302)",
+        "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-girls-makeup-toy-kit-2601-0302",
+        "publishedAt": "2026-11-23T10:23:59.000Z",
+        "contentBasis": "detail_body",
+        "contentCharacters": 1334
+      },
+      "detail": null
+    },
+    {
+      "id": "eu-commission-presscorner",
+      "name": "European Commission Press Corner",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "EU"
+      ],
+      "endpoint": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+      "itemCount": 10,
+      "elapsedMs": 2741,
+      "sample": {
+        "title": "Commission imposes provisional import quotas on hybrid passenger vehicles",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2564",
+        "publishedAt": "2026-11-23T23:00:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 460
+      },
+      "detail": null
+    },
+    {
+      "id": "de-bundeskartellamt",
+      "name": "Bundeskartellamt News",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "DE"
+      ],
+      "endpoint": "https://www.bundeskartellamt.de/DE/Service/RSS/_documents/rssnewsfeed.xml",
+      "itemCount": 30,
+      "elapsedMs": 3788,
+      "sample": {
+        "title": "10. Deutsch-Französischer Wettbewerbstag in Bonn",
+        "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/11_20_2026_DFWT.html",
+        "publishedAt": "2026-11-20T08:00:00.000Z",
+        "contentBasis": "detail_body",
+        "contentCharacters": 3311
+      },
+      "detail": null
+    },
+    {
+      "id": "es-cnmc",
+      "name": "CNMC News",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "ES"
+      ],
+      "endpoint": "https://www.cnmc.es/feed/all",
+      "itemCount": 25,
+      "elapsedMs": 2996,
+      "sample": {
+        "title": "Elecciones generales · 29 de noviembre",
+        "url": "https://www.cnmc.es/novedades/elecciones-generales-29-de-noviembre-423336",
+        "publishedAt": "2026-11-23T09:15:36.000Z",
+        "contentBasis": "detail_body",
+        "contentCharacters": 1609
+      },
+      "detail": null
+    },
+    {
+      "id": "ca-gazette-part-1",
+      "name": "Canada Gazette Part I",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "CA"
+      ],
+      "endpoint": "https://www.gazette.gc.ca/rss/p1-eng.xml",
+      "itemCount": 446,
+      "elapsedMs": 9519,
+      "sample": {
+        "title": "Canada Gazette - Part I, November 21, 2026, volume 160, number 47",
+        "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-21/html/index-eng.html",
+        "publishedAt": "2026-11-21T19:00:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 267
+      },
+      "detail": null
+    },
+    {
+      "id": "ca-gazette-part-2",
+      "name": "Canada Gazette Part II",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "CA"
+      ],
+      "endpoint": "https://www.gazette.gc.ca/rss/p2-eng.xml",
+      "itemCount": 237,
+      "elapsedMs": 7356,
+      "sample": {
+        "title": "Canada Gazette - Part II, November 18, 2026, volume 160, number 23",
+        "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/index-eng.html",
+        "publishedAt": "2026-11-18T14:00:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 313
+      },
+      "detail": null
+    },
+    {
+      "id": "ca-gazette-extra",
+      "name": "Canada Gazette Extra Editions",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "CA"
+      ],
+      "endpoint": "https://www.gazette.gc.ca/rss/en-ls-eng.xml",
+      "itemCount": 22,
+      "elapsedMs": 2247,
+      "sample": {
+        "title": "Canada Gazette — Part III, volume 8, number 1",
+        "url": "https://gazette.gc.ca/rp-pr/p3/2025/g3-04801.pdf",
+        "publishedAt": "2026-04-10T19:00:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 539
+      },
+      "detail": null
+    },
+    {
+      "id": "it-gazzetta-generale",
+      "name": "Gazzetta Ufficiale Serie Generale",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "IT"
+      ],
+      "endpoint": "https://www.gazzettaufficiale.it/rss/SG",
+      "itemCount": 28,
+      "elapsedMs": 8012,
+      "sample": {
+        "title": "LEGGE 19 novembre 2026, n.213",
+        "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/23/26G00233/SG",
+        "publishedAt": "2026-11-23T19:01:47.000Z",
+        "contentBasis": "detail_body",
+        "contentCharacters": 271
+      },
+      "detail": null
+    },
+    {
+      "id": "it-gazzetta-speciale",
+      "name": "Gazzetta Ufficiale Serie Speciale UE",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "IT"
+      ],
+      "endpoint": "https://www.gazzettaufficiale.it/rss/S2",
+      "itemCount": 43,
+      "elapsedMs": 7307,
+      "sample": {
+        "title": "DECISIONE 22 settembre 2026, n. 2126",
+        "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=5&dataPubblicazioneGazzetta=20261123&numeroGazzetta=92&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+        "publishedAt": "2026-11-22T23:00:00.000Z",
+        "contentBasis": "feed_body",
+        "contentCharacters": 417
+      },
+      "detail": null
+    },
+    {
+      "id": "mx-amvo-blog",
+      "name": "AMVO México Blog",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1_5",
+      "markets": [
+        "MX"
+      ],
+      "endpoint": "https://blog.amvo.org.mx/blog/rss.xml",
+      "itemCount": 10,
+      "elapsedMs": 5796,
+      "sample": {
+        "title": "HOT SALE® 2027: 24 de mayo al 1 de junio de 2027.",
+        "url": "https://blog.amvo.org.mx/blog/hot-sale-2027-24-de-mayo-al-1-de-junio-de-2027",
+        "publishedAt": "2026-11-23T19:00:01.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 77
+      },
+      "detail": null
+    },
+    {
+      "id": "media-retail-dive",
+      "name": "Retail Dive",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T2",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://www.retaildive.com/feeds/news/",
+      "itemCount": 10,
+      "elapsedMs": 5593,
+      "sample": {
+        "title": "Black Friday, Cyber Monday shopping projected to slip",
+        "url": "https://www.retaildive.com/news/black-friday-cyber-monday-shopping-projected-to-slip/875473/",
+        "publishedAt": "2026-11-23T20:39:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 184
+      },
+      "detail": null
+    },
+    {
+      "id": "media-jungle-scout",
+      "name": "Jungle Scout Blog",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T2",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://www.junglescout.com/blog/feed/",
+      "itemCount": 10,
+      "elapsedMs": 1421,
+      "sample": {
+        "title": "Amazon Market Watch: Top-Selling Spring Break Essentials in 2024",
+        "url": "https://www.junglescout.com/blog/amazon-market-watch-spring-break-essentials-2024/",
+        "publishedAt": "2024-03-13T15:00:09.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 322
+      },
+      "detail": null
+    },
+    {
+      "id": "media-channelx",
+      "name": "ChannelX",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T2",
+      "markets": [
+        "EU"
+      ],
+      "endpoint": "https://channelx.world/feed/",
+      "itemCount": 10,
+      "elapsedMs": 2192,
+      "sample": {
+        "title": "Base launch integration with ZEOS Multichannel Fulfilment",
+        "url": "https://channelx.world/2026/11/base-launch-integration-with-zeos-multichannel-fulfilment/",
+        "publishedAt": "2026-11-23T16:06:53.000Z",
+        "contentBasis": "feed_body",
+        "contentCharacters": 2267
+      },
+      "detail": null
+    },
+    {
+      "id": "media-eseller365",
+      "name": "eSeller365",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T2",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://eseller365.com/feed/",
+      "itemCount": 10,
+      "elapsedMs": 1380,
+      "sample": {
+        "title": "USPS Domestic Service Disruptions and Post Office Closures – Updated 8/12/2024",
+        "url": "https://eseller365.com/usps-service-disruptions-domestic-services/",
+        "publishedAt": "2024-08-12T14:30:57.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 512
+      },
+      "detail": null
+    },
+    {
+      "id": "media-modern-retail",
+      "name": "Modern Retail",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T2",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://www.modernretail.co/feed/",
+      "itemCount": 10,
+      "elapsedMs": 940,
+      "sample": {
+        "title": "Pura doubles down on brand collaborations: ‘We want to be the Spotify of fragrance’",
+        "url": "https://www.modernretail.co/marketing/pura-doubles-down-on-brand-collaborations-we-want-to-be-the-spotify-of-fragrance/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "publishedAt": "2026-11-24T05:00:00.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 149
+      },
+      "detail": null
+    },
+    {
+      "id": "media-ecommerce-news-eu",
+      "name": "Ecommerce News Europe",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T2",
+      "markets": [
+        "EU"
+      ],
+      "endpoint": "https://ecommercenews.eu/feed/",
+      "itemCount": 10,
+      "elapsedMs": 1937,
+      "sample": {
+        "title": "Allegro and Zalando climb European top 10",
+        "url": "https://ecommercenews.eu/allegro-and-zalando-climb-european-top-10/",
+        "publishedAt": "2026-11-23T13:55:09.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 300
+      },
+      "detail": null
+    },
+    {
+      "id": "media-ecommerce-nation",
+      "name": "Ecommerce Nation",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T2",
+      "markets": [
+        "EU"
+      ],
+      "endpoint": "https://www.ecommerce-nation.com/feed/",
+      "itemCount": 10,
+      "elapsedMs": 2498,
+      "sample": {
+        "title": "10 questions to Mike Barton to discover AudioEye",
+        "url": "https://www.ecommerce-nation.com/questions-mike-barton-discover-audioeye/",
+        "publishedAt": "2026-07-16T09:29:30.000Z",
+        "contentBasis": "feed_body",
+        "contentCharacters": 10842
+      },
+      "detail": null
+    },
+    {
+      "id": "media-digital-commerce-360",
+      "name": "Digital Commerce 360",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T2",
+      "markets": [
+        "US"
+      ],
+      "endpoint": "https://www.digitalcommerce360.com/feed/",
+      "itemCount": 10,
+      "elapsedMs": 1236,
+      "sample": {
+        "title": "Gap Q3 earnings: Online sales rise 3% as holiday outlook weakens",
+        "url": "https://www.digitalcommerce360.com/2026/11/23/gap-online-sales-q3-fy26/",
+        "publishedAt": "2026-11-23T23:55:05.000Z",
+        "contentBasis": "feed_body",
+        "contentCharacters": 8197
+      },
+      "detail": null
+    },
+    {
+      "id": "media-supply-chain-dive",
+      "name": "Supply Chain Dive",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T2",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://www.supplychaindive.com/feeds/news/",
+      "itemCount": 10,
+      "elapsedMs": 1619,
+      "sample": {
+        "title": "Best Buy taps AI platform for supplier insights",
+        "url": "https://www.supplychaindive.com/news/best-buy-taps-ai-platform-for-supplier-insights/875211/",
+        "publishedAt": "2026-11-23T16:05:59.000Z",
+        "contentBasis": "feed_excerpt",
+        "contentCharacters": 110
+      },
+      "detail": null
+    },
+    {
+      "id": "media-freightwaves",
+      "name": "FreightWaves",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T2",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://www.freightwaves.com/feed",
+      "itemCount": 50,
+      "elapsedMs": 2997,
+      "sample": {
+        "title": "Why AI Is Paramount to Optimizing Air Cargo",
+        "url": "https://www.freightwaves.com/news/why-ai-is-paramount-to-optimizing-air-cargo",
+        "publishedAt": "2026-11-23T19:22:28.000Z",
+        "contentBasis": "feed_body",
+        "contentCharacters": 6020
+      },
+      "detail": null
+    },
+    {
+      "id": "nl-acm-publications",
+      "name": "Netherlands ACM Publications",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "NL"
+      ],
+      "endpoint": "https://www.acm.nl/en/publications",
+      "itemCount": 5,
+      "elapsedMs": 2927,
+      "sample": {
+        "title": "Civil-society organizations warn against fraudulent online stores in run-up to holiday season",
+        "url": "https://www.acm.nl/en/publications/civil-society-organizations-warn-against-fraudulent-online-stores-run-holiday-season",
+        "publishedAt": "2026-11-17T23:00:00.000Z",
+        "contentBasis": "detail_body",
+        "contentCharacters": 5405
+      },
+      "detail": null
+    },
+    {
+      "id": "be-fps-economy-news",
+      "name": "Belgium FPS Economy News",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "BE"
+      ],
+      "endpoint": "https://economie.fgov.be/en/news",
+      "itemCount": 4,
+      "elapsedMs": 5544,
+      "sample": {
+        "title": "Nearly 9 Million Euros Allocated for the Substitution of Hazardous Chemicals in Belgium-Finalisation of the projects",
+        "url": "https://economie.fgov.be/en/news/nearly-9-million-euros-0",
+        "publishedAt": "2026-07-10T08:27:13.000Z",
+        "contentBasis": "detail_body",
+        "contentCharacters": 3519
+      },
+      "detail": null
+    },
+    {
+      "id": "fr-service-public-business",
+      "name": "France Service Public Entreprendre",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "FR"
+      ],
+      "endpoint": "https://entreprendre.service-public.gouv.fr/actualites",
+      "itemCount": 10,
+      "elapsedMs": 3963,
+      "sample": {
+        "title": "Ne manquez pas la Journée de la Stratégie PI en décembre",
+        "url": "https://entreprendre.service-public.gouv.fr/actualites/A19150",
+        "publishedAt": "2026-11-22T22:00:00.000Z",
+        "contentBasis": "detail_body",
+        "contentCharacters": 3171
+      },
+      "detail": null
+    },
+    {
+      "id": "se-consumer-agency-news",
+      "name": "Swedish Consumer Agency News",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "SE"
+      ],
+      "endpoint": "https://www.konsumentverket.se/artikellista/nyheter-och-pressmeddelanden/",
+      "itemCount": 8,
+      "elapsedMs": 2756,
+      "sample": {
+        "title": "Snus och bubbel i adventskalendern bryter mot lagen",
+        "url": "https://www.konsumentverket.se/nyhet/snus-och-bubbel-i-adventskalendern-bryter-mot-lagen/",
+        "publishedAt": "2026-11-23T12:35:00.347Z",
+        "contentBasis": "detail_body",
+        "contentCharacters": 1570
+      },
+      "detail": null
+    },
+    {
+      "id": "se-consumer-agency-recalls",
+      "name": "Swedish Consumer Agency Recalls and Safety Warnings",
+      "enabled": true,
+      "state": "PASS",
+      "tier": "T1",
+      "markets": [
+        "SE"
+      ],
+      "endpoint": "https://www.konsumentverket.se/artikellista/aterkallelser-och-varningar-for-sakerhetsbrister/",
+      "itemCount": 8,
+      "elapsedMs": 3092,
+      "sample": {
+        "title": "Flera butiker återkallar grillborstar med stålborst – kan orsaka allvarliga skador",
+        "url": "https://www.konsumentverket.se/aterkallelse/flera-butiker-aterkallar-grillborstar-med-stalborst-kan-orsaka-allvarliga-skador/",
+        "publishedAt": "2026-11-11T08:56:38.360Z",
+        "contentBasis": "detail_body",
+        "contentCharacters": 853
+      },
+      "detail": null
+    },
+    {
+      "id": "amazon-sp-api-model-releases",
+      "name": "Amazon SP-API Models Releases",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://github.com/amzn/selling-partner-api-models/releases.atom",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "官方 Atom 当前只有版本标题和日期，没有可供摘要或判断影响的正文；由 SP-API Changelog 覆盖正式更新。"
+    },
+    {
+      "id": "us-cpsc-news",
+      "name": "U.S. CPSC News",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "US"
+      ],
+      "endpoint": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/News-RSS",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "官方 RSS 的 pubDate 使用非标准日期格式，现有解析器无法可靠确定时区；CPSC Recalls 源继续启用。"
+    },
+    {
+      "id": "ca-competition-bureau-news",
+      "name": "Competition Bureau Canada News",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "CA"
+      ],
+      "endpoint": "https://competition-bureau.canada.ca/en/how-we-foster-competition/education-and-outreach/news-releases",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "2026-10-22 两轮完整复验均返回 HTTP 503，校验器重试后仍失败；暂停自动采集，保留官方入口供人工转入，恢复稳定抓取后再启用。"
+    },
+    {
+      "id": "hold-amazon-seller-news-na",
+      "name": "Amazon Seller News North America",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "NA"
+      ],
+      "endpoint": "https://sellercentral.amazon.com/news",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "需要 Seller Central 登录；V1 禁止自动登录、Cookie 和私有页面抓取，仅允许人工脱敏转入。"
+    },
+    {
+      "id": "hold-amazon-seller-news-eu",
+      "name": "Amazon Seller News Europe",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "EU"
+      ],
+      "endpoint": "https://sellercentral.amazon.co.uk/news",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "需要 Seller Central 登录；V1 只接受浏览器本地脱敏后由管理员提交的文本。"
+    },
+    {
+      "id": "hold-amazon-ads-updates",
+      "name": "Amazon Ads Updates",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://advertising.amazon.com/library/news",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "列表依赖动态渲染且未确认稳定 RSS/JSON；V1 不启用付费渲染。"
+    },
+    {
+      "id": "hold-amazon-seller-forums-us",
+      "name": "Amazon Seller Forums US",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T2",
+      "markets": [
+        "US"
+      ],
+      "endpoint": "https://sellercentral.amazon.com/seller-forums/",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "未确认无需登录且可稳定获取的公开 RSS/JSON；只可作为社区线索。"
+    },
+    {
+      "id": "hold-amazon-seller-forums-eu",
+      "name": "Amazon Seller Forums Europe",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T2",
+      "markets": [
+        "EU"
+      ],
+      "endpoint": "https://sellercentral.amazon.co.uk/seller-forums/",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "未确认稳定公开接口；社区内容不能独立支持影响结论或即时提醒。"
+    },
+    {
+      "id": "hold-ca-product-recalls",
+      "name": "Health Canada Recalls and Safety Alerts",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "CA"
+      ],
+      "endpoint": "https://recalls-rappels.canada.ca/en",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "公开 RSS 在本机校验返回 403；连续失败不得静默启用。"
+    },
+    {
+      "id": "hold-mx-profeco",
+      "name": "PROFECO México",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "MX"
+      ],
+      "endpoint": "https://www.gob.mx/profeco",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "gob.mx 在本机公开抓取返回 403；等待可审计的 RSS/JSON 或人工转入。"
+    },
+    {
+      "id": "hold-fr-dgccrf",
+      "name": "DGCCRF France",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "FR"
+      ],
+      "endpoint": "https://www.economie.gouv.fr/dgccrf/actualites",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "公开列表受 Cloudflare 拦截；不使用付费渲染绕过。"
+    },
+    {
+      "id": "hold-it-agcm",
+      "name": "AGCM Italy",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "IT"
+      ],
+      "endpoint": "https://www.agcm.it/media/comunicati-stampa",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "公开列表在本机返回 403；保留为人工核查来源。"
+    },
+    {
+      "id": "hold-eu-echa",
+      "name": "European Chemicals Agency",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "EU"
+      ],
+      "endpoint": "https://echa.europa.eu/news-and-events/news-alerts",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "候选 feed 在本机返回 403，尚无稳定公开替代接口。"
+    },
+    {
+      "id": "hold-pl-uokik",
+      "name": "UOKiK Poland",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T1",
+      "markets": [
+        "PL"
+      ],
+      "endpoint": "https://uokik.gov.pl/en/feed",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "已发现官方 feed，但本机连续连接超时；待云端网络复验后再启用。"
+    },
+    {
+      "id": "hold-reddit-fba",
+      "name": "Reddit r/FulfillmentByAmazon",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T2",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://www.reddit.com/r/FulfillmentByAmazon/",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "公开 RSS 在本机未稳定通过；即使启用也只作为 hot_signal，不支持正式提醒。"
+    },
+    {
+      "id": "hold-reddit-amazonseller",
+      "name": "Reddit r/AmazonSeller",
+      "enabled": false,
+      "state": "HOLD",
+      "tier": "T2",
+      "markets": [
+        "GLOBAL"
+      ],
+      "endpoint": "https://www.reddit.com/r/AmazonSeller/",
+      "itemCount": null,
+      "elapsedMs": null,
+      "sample": null,
+      "detail": "公开 RSS 在本机未稳定通过；社区说法不得被模型当作官方变化。"
+    }
+  ]
+}

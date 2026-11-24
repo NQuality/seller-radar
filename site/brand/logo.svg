@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">卖家雷达</title>
+  <rect width="512" height="512" rx="116" fill="#13191c"/>
+  <circle cx="256" cy="256" r="148" fill="none" stroke="#2ce2e8" stroke-width="18" opacity=".28"/>
+  <circle cx="256" cy="256" r="94" fill="none" stroke="#2ce2e8" stroke-width="16" opacity=".55"/>
+  <path d="M256 256 394 127A188 188 0 0 1 439 256Z" fill="#2ce2e8" opacity=".18"/>
+  <path d="M256 256 385 136" fill="none" stroke="#2ce2e8" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="26" fill="#2ce2e8"/>
+  <circle cx="385" cy="136" r="22" fill="#ffb84d"/>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "name": "@aihot/seller-impact",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./module.ts",
+    "./server": "./server.ts",
+    "./web": "./web.tsx",
+    "./types": "./types.ts",
+    "./domain": "./domain.ts",
+    "./redaction": "./redaction.ts",
+    "./readiness": "./readiness.ts"
+  },
+  "dependencies": {
+    "@aihot/backend": "*",
+    "@aihot/contracts": "*",
+    "@aihot/site": "*",
+    "@aihot/web": "*",
+    "fastify": "5.12.5",
+    "react": "19.3.0",
+    "react-router": "8.4.0",
+    "zod": "4.6.5"
+  }
+}

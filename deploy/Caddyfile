@@ -1,0 +1,11 @@
+# HTTPS in front of the site: Caddy gets and renews the certificate for SITE_DOMAIN and compresses
+# responses. Point the domain's DNS at this server first.
+{$SITE_DOMAIN} {
+	encode zstd gzip
+	basic_auth {
+		{$SITE_BASIC_AUTH_USER} {$SITE_BASIC_AUTH_HASH}
+	}
+	reverse_proxy web:3000 {
+		header_up X-Seller-Radar-Gate {$SELLER_RADAR_GATE_TOKEN}
+	}
+}

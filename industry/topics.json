@@ -1,0 +1,49 @@
+{
+  "groups": [
+    { "key": "genre", "name": "站点与区域", "blurb": "按北美、欧洲及 12 个目标市场追踪" },
+    { "key": "field", "name": "经营环节", "blurb": "按账号、费用、广告、Listing、合规和工具追踪" },
+    { "key": "company", "name": "平台与机构", "blurb": "按 Amazon、广告、开发者服务和监管机构追踪" }
+  ],
+  "topics": [
+    { "slug": "north-america", "name": "北美", "group": "genre", "tags": ["北美"], "definition": "美国、加拿大和墨西哥站共同适用或相互影响的变化。" },
+    { "slug": "united-states", "name": "美国站", "group": "genre", "tags": ["美国站"], "definition": "Amazon.com 美国站及美国联邦监管对卖家的影响。" },
+    { "slug": "canada", "name": "加拿大站", "group": "genre", "tags": ["加拿大站"], "definition": "Amazon.ca 与加拿大监管、税务和物流变化。" },
+    { "slug": "mexico", "name": "墨西哥站", "group": "genre", "tags": ["墨西哥站"], "definition": "Amazon.com.mx 与墨西哥监管、税务和物流变化。" },
+    { "slug": "europe", "name": "欧洲", "group": "genre", "tags": ["欧洲"], "definition": "欧盟、英国及跨欧洲卖家共同适用的规则和市场变化。" },
+    { "slug": "united-kingdom", "name": "英国站", "group": "genre", "tags": ["英国站"], "definition": "Amazon.co.uk 与英国监管、税务和物流变化。" },
+    { "slug": "germany", "name": "德国站", "group": "genre", "tags": ["德国站"], "definition": "Amazon.de 与德国监管、VAT、EPR 和物流变化。" },
+    { "slug": "france", "name": "法国站", "group": "genre", "tags": ["法国站"], "definition": "Amazon.fr 与法国监管、税务和 EPR 变化。" },
+    { "slug": "italy", "name": "意大利站", "group": "genre", "tags": ["意大利站"], "definition": "Amazon.it 与意大利监管、税务和物流变化。" },
+    { "slug": "spain", "name": "西班牙站", "group": "genre", "tags": ["西班牙站"], "definition": "Amazon.es 与西班牙监管、税务和物流变化。" },
+    { "slug": "netherlands", "name": "荷兰站", "group": "genre", "tags": ["荷兰站"], "definition": "Amazon.nl 与荷兰消费者、竞争和税务变化。" },
+    { "slug": "sweden", "name": "瑞典站", "group": "genre", "tags": ["瑞典站"], "definition": "Amazon.se 与瑞典消费者、竞争和税务变化。" },
+    { "slug": "poland", "name": "波兰站", "group": "genre", "tags": ["波兰站"], "definition": "Amazon.pl 与波兰消费者、竞争和税务变化。" },
+    { "slug": "belgium", "name": "比利时站", "group": "genre", "tags": ["比利时站"], "definition": "Amazon.com.be 与比利时消费者、竞争和税务变化。" },
+
+    { "slug": "platform-account", "name": "平台政策与账号", "group": "field", "tags": ["平台政策与账号"], "definition": "平台规则、卖家绩效、账号健康和申诉变化。" },
+    { "slug": "fees-logistics", "name": "费用与物流", "group": "field", "tags": ["费用与物流"], "definition": "佣金、FBA、仓储、入库、配送、退货和库存变化。" },
+    { "slug": "ads-traffic", "name": "广告与流量", "group": "field", "tags": ["广告与流量"], "definition": "Amazon Ads、促销、搜索流量、推荐和归因变化。" },
+    { "slug": "listing-brand", "name": "Listing 与品牌", "group": "field", "tags": ["Listing 与品牌"], "definition": "详情页、变体、A+、品牌注册和知识产权变化。" },
+    { "slug": "compliance-tax", "name": "合规与税务", "group": "field", "tags": ["合规与税务"], "definition": "产品安全、消费者保护、VAT、EPR、GPSR 和海关变化。" },
+    { "slug": "market-tools", "name": "市场与工具", "group": "field", "tags": ["市场与工具"], "definition": "市场数据、卖家软件、SP-API 和经营方法变化。" },
+
+    { "slug": "amazon", "name": "Amazon / Seller Central", "group": "company", "entityId": "amazon", "definition": "Amazon 平台与 Seller Central 的官方变化。" },
+    { "slug": "amazon-ads", "name": "Amazon Ads", "group": "company", "entityId": "amazon-ads", "definition": "Amazon Ads 产品、政策、报表与广告入口变化。" },
+    { "slug": "amazon-sp-api", "name": "Amazon SP-API", "group": "company", "entityId": "amazon-sp-api", "definition": "Selling Partner API 版本、弃用、权限和开发者公告。" },
+    { "slug": "ftc", "name": "FTC", "group": "company", "entityId": "ftc", "definition": "美国联邦贸易委员会中与平台竞争、消费者保护和在线卖家有关的变化。" },
+    { "slug": "cpsc", "name": "CPSC", "group": "company", "entityId": "cpsc", "definition": "美国消费品安全委员会的召回、产品安全和执法变化。" },
+    { "slug": "competition-bureau-ca", "name": "Competition Bureau Canada", "group": "company", "entityId": "competition-bureau-ca", "definition": "加拿大竞争局中与电商平台和卖家有关的变化。" },
+    { "slug": "cma", "name": "CMA", "group": "company", "entityId": "cma", "definition": "英国竞争与市场管理局中与平台、消费者和卖家有关的变化。" },
+    { "slug": "eu-commission", "name": "European Commission", "group": "company", "entityId": "eu-commission", "definition": "欧盟委员会中与数字平台、产品合规、税务和消费者保护有关的变化。" },
+    { "slug": "euipo", "name": "EUIPO", "group": "company", "entityId": "euipo", "definition": "欧盟知识产权局中与品牌、商标和侵权治理有关的变化。" },
+    { "slug": "echa", "name": "ECHA", "group": "company", "entityId": "echa", "definition": "欧洲化学品管理局中与商品材料和化学品合规有关的变化。" },
+    { "slug": "bundeskartellamt", "name": "Bundeskartellamt", "group": "company", "entityId": "bundeskartellamt", "definition": "德国联邦卡特尔局中与平台竞争和卖家有关的变化。" },
+    { "slug": "dgccrf", "name": "DGCCRF", "group": "company", "entityId": "dgccrf", "definition": "法国竞争、消费者事务与反欺诈总局中与电商卖家有关的变化。" },
+    { "slug": "agcm", "name": "AGCM", "group": "company", "entityId": "agcm", "definition": "意大利竞争与市场管理局中与平台和消费者保护有关的变化。" },
+    { "slug": "cnmc", "name": "CNMC", "group": "company", "entityId": "cnmc", "definition": "西班牙国家市场与竞争委员会中与平台和卖家有关的变化。" },
+    { "slug": "acm", "name": "ACM", "group": "company", "entityId": "acm", "definition": "荷兰消费者与市场管理局中与平台和在线销售有关的变化。" },
+    { "slug": "konkurrensverket", "name": "Konkurrensverket", "group": "company", "entityId": "konkurrensverket", "definition": "瑞典竞争管理局中与平台和在线卖家有关的变化。" },
+    { "slug": "uokik", "name": "UOKiK", "group": "company", "entityId": "uokik", "definition": "波兰竞争与消费者保护局中与平台和电商卖家有关的变化。" },
+    { "slug": "fps-economy-be", "name": "FPS Economy Belgium", "group": "company", "entityId": "fps-economy-be", "definition": "比利时经济主管部门中与消费者保护、产品和电商卖家有关的变化。" }
+  ]
+}
